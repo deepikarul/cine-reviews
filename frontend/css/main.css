@@ -5,7 +5,7 @@ h1 {
 }
 
 .nav {
-    background-color: #b80e0e;
+  background-color: #b80e0e;
 }
 
 .nav-link {
@@ -18,19 +18,19 @@ h1 {
 }
 
 #review-form {
-    background-color: #fdffe4;
-    padding: 2% 2% 1% 2%;
-    border: 1px solid black;
-    border-radius: 1%;
+  background-color: #fdffe4;
+  padding: 2% 2% 1% 2%;
+  border: 1px solid black;
+  border-radius: 1%;
 }
 
 #reviews {
-    flex-wrap: wrap;
-    display: flex;
+  flex-wrap: wrap;
+  display: flex;
 }
 
 .card-body {
-    background-color: #fdffe4;
-    width: fit-content;
-    margin: 4%;
+  background-color: #fdffe4;
+  width: fit-content;
+  margin: 4%;
 }

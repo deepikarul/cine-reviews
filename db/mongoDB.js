@@ -35,7 +35,7 @@ function mongoDB() {
     return reviews.findOneAndUpdate(
       { _id },
       { $set: fields },
-      { returnDocument: "after" }
+      { returnDocument: "after" },
     );
   };
 

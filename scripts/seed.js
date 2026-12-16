@@ -20,13 +20,13 @@ try {
 
   if (existing > 0 && !reset) {
     console.log(
-      `MovieReviews already has ${existing} documents. Re-run with --reset to replace them.`
+      `MovieReviews already has ${existing} documents. Re-run with --reset to replace them.`,
     );
   } else {
     if (reset) await reviews.deleteMany({});
     const { insertedCount } = await reviews.insertMany(seed);
     console.log(
-      `Inserted ${insertedCount} reviews into ${DB_NAME}.MovieReviews`
+      `Inserted ${insertedCount} reviews into ${DB_NAME}.MovieReviews`,
     );
   }
 } catch (err) {

@@ -8,8 +8,8 @@ const FIELDS = ["movie_name", "genre", "release_year", "review"];
 const pick = (body = {}) =>
   Object.fromEntries(
     FIELDS.filter((f) => typeof body[f] === "string" && body[f].trim()).map(
-      (f) => [f, body[f].trim()]
-    )
+      (f) => [f, body[f].trim()],
+    ),
   );
 
 reviewsRouter.post("/reviews", async (req, res, next) => {

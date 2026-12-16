@@ -31,9 +31,9 @@ function ReviewList(container) {
       el(
         "h6",
         "card-subtitle mb-2 text-muted",
-        `${r.genre} · ${r.release_year}`
+        `${r.genre} · ${r.release_year}`,
       ),
-      el("p", "card-text", r.review)
+      el("p", "card-text", r.review),
     );
 
     const edit = el("a", "btn btn-sm btn-outline-secondary me-2", "Edit");
@@ -61,7 +61,7 @@ function ReviewList(container) {
       container.replaceChildren(
         ...(reviews.length
           ? reviews.map(renderCard)
-          : [el("p", "", "No reviews yet. Make the first one!")])
+          : [el("p", "", "No reviews yet. Make the first one!")]),
       );
     } catch (err) {
       console.error("Failed to load reviews", err);
@@ -69,8 +69,8 @@ function ReviewList(container) {
         el(
           "p",
           "text-danger",
-          "Failed to load reviews. Please try again later."
-        )
+          "Failed to load reviews. Please try again later.",
+        ),
       );
     }
   };
@@ -99,7 +99,7 @@ async function setupForm(form) {
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const data = Object.fromEntries(
-      fields.map((f) => [f, form.elements[f].value])
+      fields.map((f) => [f, form.elements[f].value]),
     );
     try {
       await api(id ? `${API}/${encodeURIComponent(id)}` : API, {
