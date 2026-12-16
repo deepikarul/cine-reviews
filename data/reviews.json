@@ -1,0 +1,7002 @@
+[
+  {
+    "id": 1,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 2,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 3,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 4,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 5,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 6,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 7,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 8,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 9,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 10,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 11,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 12,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 13,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 14,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 15,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 16,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 17,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 18,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 19,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 20,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 21,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 22,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 23,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 24,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 25,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 26,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 27,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 28,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 29,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 30,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 31,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 32,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 33,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 34,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 35,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 36,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 37,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 38,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 39,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 40,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 41,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 42,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 43,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 44,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 45,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 46,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 47,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 48,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 49,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 50,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 51,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 52,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 53,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 54,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 55,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 56,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 57,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 58,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 59,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 60,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 61,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 62,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 63,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 64,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 65,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 66,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 67,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 68,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 69,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 70,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 71,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 72,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 73,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 74,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 75,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 76,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 77,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 78,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 79,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 80,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 81,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 82,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 83,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 84,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 85,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 86,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 87,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 88,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 89,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 90,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 91,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 92,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 93,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 94,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 95,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 96,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 97,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 98,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 99,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 100,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 101,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 102,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 103,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 104,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 105,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 106,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 107,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 108,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 109,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 110,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 111,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 112,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 113,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 114,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 115,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 116,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 117,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 118,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 119,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 120,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 121,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 122,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 123,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 124,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 125,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 126,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 127,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 128,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 129,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 130,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 131,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 132,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 133,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 134,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 135,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 136,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 137,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 138,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 139,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 140,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 141,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 142,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 143,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 144,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 145,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 146,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 147,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 148,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 149,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 150,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 151,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 152,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 153,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 154,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 155,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 156,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 157,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 158,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 159,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 160,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 161,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 162,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 163,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 164,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 165,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 166,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 167,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 168,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 169,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 170,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 171,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 172,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 173,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 174,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 175,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 176,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 177,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 178,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 179,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 180,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 181,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 182,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 183,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 184,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 185,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 186,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 187,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 188,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 189,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 190,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 191,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 192,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 193,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 194,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 195,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 196,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 197,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 198,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 199,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 200,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 201,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 202,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 203,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 204,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 205,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 206,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 207,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 208,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 209,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 210,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 211,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 212,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 213,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 214,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 215,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 216,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 217,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 218,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 219,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 220,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 221,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 222,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 223,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 224,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 225,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 226,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 227,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 228,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 229,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 230,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 231,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 232,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 233,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 234,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 235,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 236,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 237,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 238,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 239,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 240,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 241,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 242,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 243,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 244,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 245,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 246,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 247,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 248,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 249,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 250,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 251,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 252,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 253,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 254,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 255,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 256,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 257,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 258,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 259,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 260,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 261,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 262,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 263,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 264,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 265,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 266,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 267,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 268,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 269,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 270,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 271,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 272,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 273,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 274,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 275,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 276,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 277,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 278,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 279,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 280,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 281,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 282,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 283,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 284,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 285,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 286,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 287,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 288,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 289,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 290,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 291,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 292,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 293,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 294,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 295,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 296,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 297,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 298,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 299,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 300,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 301,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 302,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 303,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 304,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 305,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 306,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 307,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 308,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 309,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 310,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 311,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 312,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 313,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 314,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 315,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 316,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 317,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 318,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 319,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 320,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 321,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 322,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 323,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 324,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 325,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 326,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 327,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 328,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 329,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 330,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 331,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 332,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 333,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 334,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 335,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 336,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 337,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 338,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 339,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 340,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 341,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 342,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 343,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 344,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 345,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 346,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 347,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 348,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 349,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 350,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 351,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 352,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 353,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 354,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 355,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 356,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 357,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 358,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 359,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 360,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 361,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 362,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 363,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 364,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 365,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 366,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 367,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 368,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 369,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 370,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 371,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 372,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 373,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 374,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 375,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 376,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 377,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 378,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 379,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 380,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 381,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 382,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 383,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 384,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 385,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 386,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 387,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 388,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 389,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 390,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 391,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 392,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 393,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 394,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 395,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 396,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 397,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 398,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 399,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 400,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 401,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 402,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 403,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 404,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 405,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 406,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 407,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 408,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 409,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 410,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 411,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 412,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 413,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 414,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 415,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 416,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 417,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 418,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 419,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 420,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 421,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 422,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 423,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 424,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 425,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 426,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 427,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 428,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 429,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 430,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 431,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 432,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 433,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 434,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 435,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 436,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 437,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 438,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 439,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 440,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 441,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 442,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 443,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 444,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 445,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 446,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 447,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 448,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 449,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 450,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 451,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 452,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 453,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 454,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 455,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 456,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 457,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 458,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 459,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 460,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 461,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 462,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 463,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 464,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 465,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 466,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 467,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 468,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 469,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 470,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 471,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 472,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 473,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 474,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 475,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 476,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 477,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 478,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 479,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 480,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 481,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 482,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 483,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 484,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 485,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 486,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 487,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 488,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 489,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 490,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 491,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 492,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 493,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 494,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 495,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 496,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 497,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 498,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 499,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 500,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 501,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 502,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 503,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 504,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 505,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 506,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 507,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 508,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 509,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 510,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 511,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 512,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 513,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 514,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 515,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 516,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 517,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 518,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 519,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 520,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 521,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 522,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 523,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 524,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 525,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 526,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 527,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 528,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 529,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 530,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 531,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 532,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 533,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 534,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 535,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 536,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 537,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 538,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 539,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 540,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 541,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 542,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 543,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 544,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 545,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 546,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 547,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 548,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 549,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 550,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 551,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 552,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 553,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 554,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 555,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 556,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 557,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 558,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 559,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 560,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 561,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 562,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 563,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 564,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 565,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 566,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 567,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 568,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 569,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 570,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 571,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 572,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 573,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 574,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 575,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 576,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 577,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 578,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 579,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 580,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 581,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 582,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 583,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 584,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 585,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 586,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 587,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 588,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 589,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 590,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 591,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 592,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 593,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 594,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 595,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 596,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 597,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 598,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 599,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 600,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 601,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 602,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 603,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 604,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 605,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 606,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 607,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 608,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 609,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 610,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 611,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 612,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 613,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 614,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 615,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 616,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 617,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 618,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 619,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 620,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 621,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 622,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 623,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 624,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 625,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 626,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 627,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 628,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 629,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 630,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 631,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 632,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 633,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 634,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 635,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 636,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 637,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 638,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 639,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 640,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 641,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 642,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 643,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 644,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 645,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 646,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 647,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 648,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 649,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 650,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 651,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 652,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 653,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 654,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 655,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 656,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 657,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 658,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 659,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 660,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 661,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 662,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 663,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 664,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 665,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 666,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 667,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 668,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 669,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 670,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 671,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 672,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 673,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 674,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 675,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 676,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 677,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 678,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 679,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 680,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 681,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 682,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 683,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 684,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 685,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 686,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 687,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 688,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 689,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 690,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 691,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 692,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 693,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 694,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 695,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 696,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 697,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 698,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 699,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 700,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 701,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 702,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 703,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 704,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 705,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 706,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 707,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 708,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 709,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 710,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 711,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 712,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 713,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 714,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 715,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 716,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 717,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 718,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 719,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 720,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 721,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 722,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 723,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 724,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 725,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 726,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 727,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 728,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 729,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 730,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 731,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 732,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 733,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 734,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 735,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 736,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 737,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 738,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 739,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 740,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 741,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 742,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 743,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 744,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 745,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 746,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 747,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 748,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 749,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 750,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 751,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 752,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 753,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 754,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 755,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 756,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 757,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 758,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 759,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 760,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 761,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 762,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 763,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 764,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 765,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 766,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 767,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 768,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 769,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 770,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 771,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 772,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 773,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 774,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 775,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 776,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 777,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 778,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 779,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 780,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 781,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 782,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 783,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 784,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 785,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 786,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 787,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 788,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 789,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 790,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 791,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 792,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 793,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 794,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 795,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 796,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 797,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 798,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 799,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 800,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 801,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 802,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 803,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 804,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 805,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 806,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 807,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 808,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 809,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 810,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 811,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 812,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 813,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 814,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 815,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 816,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 817,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 818,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 819,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 820,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 821,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 822,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 823,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 824,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 825,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 826,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 827,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 828,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 829,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 830,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 831,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 832,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 833,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 834,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 835,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 836,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 837,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 838,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 839,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 840,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 841,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 842,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 843,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 844,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 845,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 846,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 847,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 848,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 849,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 850,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 851,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 852,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 853,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 854,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 855,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 856,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 857,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 858,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 859,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 860,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 861,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 862,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 863,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 864,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 865,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 866,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 867,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 868,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 869,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 870,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 871,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 872,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 873,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 874,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 875,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 876,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 877,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 878,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 879,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 880,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 881,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 882,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 883,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 884,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 885,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 886,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 887,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 888,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 889,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 890,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 891,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 892,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 893,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 894,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 895,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 896,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 897,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 898,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 899,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 900,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 901,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 902,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 903,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 904,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 905,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 906,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 907,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 908,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 909,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 910,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 911,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 912,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 913,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 914,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 915,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 916,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 917,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 918,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 919,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 920,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 921,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 922,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 923,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 924,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 925,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 926,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 927,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 928,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 929,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 930,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 931,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 932,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 933,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 934,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 935,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 936,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 937,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 938,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 939,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 940,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 941,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 942,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 943,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 944,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 945,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 946,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 947,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 948,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 949,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 950,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 951,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 952,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 953,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 954,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 955,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 956,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 957,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 958,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 959,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 960,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 961,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 962,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 963,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 964,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 965,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 966,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 967,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 968,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 969,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 970,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 971,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 972,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 973,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 974,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 975,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 976,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 977,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 978,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 979,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 980,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 981,
+    "movie_name": "The Shawshank Redemption",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 982,
+    "movie_name": "The Godfather",
+    "genre": "Crime",
+    "release_year": "1972",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 983,
+    "movie_name": "The Dark Knight",
+    "genre": "Action",
+    "release_year": "2008",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 984,
+    "movie_name": "Pulp Fiction",
+    "genre": "Crime",
+    "release_year": "1994",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 985,
+    "movie_name": "Forrest Gump",
+    "genre": "Drama",
+    "release_year": "1994",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 986,
+    "movie_name": "Inception",
+    "genre": "Sci-Fi",
+    "release_year": "2010",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 987,
+    "movie_name": "The Matrix",
+    "genre": "Sci-Fi",
+    "release_year": "1999",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 988,
+    "movie_name": "Titanic",
+    "genre": "Romance",
+    "release_year": "1997",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 989,
+    "movie_name": "Gladiator",
+    "genre": "Action",
+    "release_year": "2000",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 990,
+    "movie_name": "Interstellar",
+    "genre": "Sci-Fi",
+    "release_year": "2014",
+    "review": "An enjoyable movie with lasting appeal."
+  },
+  {
+    "id": 991,
+    "movie_name": "The Lion King",
+    "genre": "Animation",
+    "release_year": "1994",
+    "review": "A compelling and memorable film."
+  },
+  {
+    "id": 992,
+    "movie_name": "Avatar",
+    "genre": "Fantasy",
+    "release_year": "2009",
+    "review": "Strong performances and engaging storytelling."
+  },
+  {
+    "id": 993,
+    "movie_name": "Jaws",
+    "genre": "Thriller",
+    "release_year": "1975",
+    "review": "A classic that remains highly entertaining."
+  },
+  {
+    "id": 994,
+    "movie_name": "Alien",
+    "genre": "Horror",
+    "release_year": "1979",
+    "review": "Visually impressive with a solid narrative."
+  },
+  {
+    "id": 995,
+    "movie_name": "Toy Story",
+    "genre": "Animation",
+    "release_year": "1995",
+    "review": "An emotional and rewarding experience."
+  },
+  {
+    "id": 996,
+    "movie_name": "Casablanca",
+    "genre": "Romance",
+    "release_year": "1942",
+    "review": "Thought-provoking and well crafted."
+  },
+  {
+    "id": 997,
+    "movie_name": "Jurassic Park",
+    "genre": "Adventure",
+    "release_year": "1993",
+    "review": "Rich characters and excellent pacing."
+  },
+  {
+    "id": 998,
+    "movie_name": "Goodfellas",
+    "genre": "Crime",
+    "release_year": "1990",
+    "review": "A standout entry in its genre."
+  },
+  {
+    "id": 999,
+    "movie_name": "The Silence of the Lambs",
+    "genre": "Thriller",
+    "release_year": "1991",
+    "review": "Captivating from beginning to end."
+  },
+  {
+    "id": 1000,
+    "movie_name": "Rocky",
+    "genre": "Sport",
+    "release_year": "1976",
+    "review": "An enjoyable movie with lasting appeal."
+  }
+]

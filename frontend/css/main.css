@@ -1,0 +1,18 @@
+body {
+  background-color: #fdffe4;
+}
+
+h1 {
+  color: #b80e0e;
+  position: relative;
+  padding: 2%;
+}
+
+.nav-link {
+  color: #b80e0e;
+}
+
+.nav-tabs .nav-link.active {
+  color: white;
+  background-color: #b80e0e;
+}
