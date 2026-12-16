@@ -1,0 +1,35 @@
+{
+  "name": "cine-reviews",
+  "version": "1.0.0",
+  "description": "",
+  "main": "backend.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepikarul/cine-reviews.git"
+  },
+  "keywords": [],
+  "author": "Deepika Arulselvan",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/deepikarul/cine-reviews/issues"
+  },
+  "homepage": "https://github.com/deepikarul/cine-reviews#readme",
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-plugin-jest": "29.17.5",
+    "eslint-plugin-prettier": "5.5.7",
+    "globals": "17.15.0",
+    "jest": "30.5.2",
+    "prettier": "3.10.3"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14"
+  }
+}

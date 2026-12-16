@@ -1,8 +1,8 @@
 # Design Document
 
-## Project Description 
+## Project Description
 
-Cine Reviews is a web application that has many movie reviews on different movies. Users can look through and read movie reviews. They can also write and post their own movie review as well. 
+Cine Reviews is a web application that has many movie reviews on different movies. Users can look through and read movie reviews. They can also write and post their own movie review as well.
 
 ## User Personas
 
@@ -10,19 +10,19 @@ Cine Reviews is a web application that has many movie reviews on different movie
 
 - Lewis - Someone who hosts movie watch parties with their friends every weekend.
 
-- David - Loves writing their thoughts on movies they have watched. 
+- David - Loves writing their thoughts on movies they have watched.
 
 ## User Stories
 
-- As Emily, after I watch a movie, I want to be able to see what other people are saying about that movie.  
+- As Emily, after I watch a movie, I want to be able to see what other people are saying about that movie.
 
 - As Lewis, I want to choose movies for watch parties that my friends would enjoy. I want to read reviews on movies and choose the movie based on what people thought of the movie.
 
 - As David, I want to be able to write about movies I have watched. I want to be able to share my thoughts on a movie with others.
 
-## Design Mockups 
+## Design Mockups
 
-Made in Figma 
+Made in Figma
 
 ![Movie Reviews Page](.\screenshots\mockup-movie-reviews.png)
 
